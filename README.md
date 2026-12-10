@@ -5,11 +5,9 @@
 </p>
 
 ![](https://komarev.com/ghpvc/?username=Weihua-Zhao97&color=green)
-<a href="https://www.linkedin.com/in/wz97/">
-  <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-</a>
 
-<h2 align="center"> :pushpin: About Me: My Professional Development Path
+
+<h2 align="center"> :pushpin: About Me
 <br/>
 <br/>
 
